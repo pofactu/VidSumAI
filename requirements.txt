@@ -1,0 +1,6 @@
+telethon==1.28.5
+aiohttp==3.8.5
+openai-whisper
+moviepy
+ffmpeg-python
+python-dotenv 
